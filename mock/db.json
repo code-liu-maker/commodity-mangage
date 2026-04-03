@@ -1,0 +1,45 @@
+{
+  "user": [
+    {
+      "id": "1",
+      "loginId": "admin",
+      "userName": "管理员",
+      "currentPassword": "123",
+      "userType": "0"
+    }
+  ],
+  "goods": [
+    {
+      "id": "1001",
+      "goodsName": "笔记本电脑",
+      "price": "5999",
+      "stock": "30",
+      "createDate": "2025-12-01",
+      "status": "已下架"
+    },
+    {
+      "id": "1002",
+      "goodsName": "智能手机",
+      "price": "3999",
+      "stock": "50",
+      "createDate": "2025-12-05",
+      "status": "已上架"
+    },
+    {
+      "id": "t6w964gw",
+      "goodsName": "电话手表",
+      "price": "599",
+      "stock": "50",
+      "createDate": "2025-12-14T16:00:00.000Z",
+      "status": "已下架"
+    },
+    {
+      "id": "wbpzlrkg",
+      "goodsName": "全自动洗衣机",
+      "price": "1299",
+      "stock": "32",
+      "createDate": "2025-12-14T16:00:00.000Z",
+      "status": "已下架"
+    }
+  ]
+}
